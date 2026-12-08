@@ -1,4 +1,4 @@
-### 🎹 "death bed" (coffee for your head) by Powfu — Strudel Cover
+### 🎹 "DEATH BED" (coffee for your head) by Powfu — Strudel Cover
 
 ## Listen to the Project :
 
@@ -14,7 +14,13 @@ This is a strudel cover of the 2020 viral hit **"death bed (coffee for your head
 
 ### Screenshots
 
-![Project Screenshot](SS.png)
+![Project Screenshot](Cover.png)
+
+---
+
+### Resources 
+
+![Project Screenshot](Notes.png)
 
 ## Getting Started
 
