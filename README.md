@@ -14,7 +14,7 @@
 
 ## Description
 
-This is a strudel cover of the 2020 viral hit **"death bed (coffee for your head)"** by Canadian rapper and singer **Powfu** (featuring beabadoobee). The song is famous for sampling beabadoobee's 2017 track *"Coffee"*, blending her gentle, ukulele-driven indie-pop melody with lo-fi hip-hop beats and Powfu's melancholic rap verses. 
+This is a strudel cover of "death bed (coffee for your head)" by Powfu featuring beabadoobee. The code recreates the 32 bar chord progression and the vocal melody from the original track using Strudel. The melody uses precise timing weights to preserve the exact rhythm and syncopation of the song. The chords and bass repeat in a steady loop to create the laid back lo fi feel.
 
 ### Screenshots
 
